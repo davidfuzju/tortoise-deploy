@@ -103,7 +103,10 @@ The steps set up the `base` variant. For `modules` or `modules-bots`, which the
 
    The first start takes longer, because it creates the databases. Do not
    interrupt it, or you may have to remove the database volume and start over.
-   The server is ready when it prints `World server is up and running!`.
+   When you use the `modules-bots` variant, the `mangosd` service also builds
+   the travel map for the bots, which can take around half an hour, depending
+   on the hardware. The server is ready when it prints
+   `World server is up and running!`.
 
 6. Create your first account. To do that, attach to the server console:
 
@@ -225,15 +228,13 @@ You are welcome to help out!
 ## Licenses
 
 - [`AGPL-3.0-or-later`][license-agpl-3.0-or-later] (Code)
-- [`AGPL-3.0-only`][license-agpl-3.0-only] (Some patches)
-- [`GPL-2.0-only`][license-gpl-2.0-only] (Database entrypoint script, based on
-  MariaDB's)
-- [`GPL-2.0-or-later`][license-gpl-2.0-or-later] (Patches)
 - [`CC-BY-SA-4.0`][license-cc-by-sa-4.0] (Documentation, graphic assets, and
   issue templates)
 - [`CC0-1.0`][license-cc0-1.0] (Configuration files)
 
-This project follows the [REUSE specification][reuse-spec].
+This project follows the [REUSE specification][reuse-spec].  
+Patches and other files based on upstream projects are licensed like those
+projects.
 
 ## Disclaimer
 
@@ -262,18 +263,15 @@ non-commercial use only and comes with no warranty.
 [docker]: https://docs.docker.com/get-docker/
 [docker-compose]: https://docs.docker.com/compose/install/
 [issues]: https://github.com/mserajnik/tortoise-deploy/issues
-[license-agpl-3.0-only]: LICENSES/AGPL-3.0-only.txt
 [license-agpl-3.0-or-later]: LICENSES/AGPL-3.0-or-later.txt
 [license-cc-by-sa-4.0]: LICENSES/CC-BY-SA-4.0.txt
 [license-cc0-1.0]: LICENSES/CC0-1.0.txt
-[license-gpl-2.0-only]: LICENSES/GPL-2.0-only.txt
-[license-gpl-2.0-or-later]: LICENSES/GPL-2.0-or-later.txt
 [lost-city-rs]: https://github.com/LostCityRS
 [lost-city-rs-deploy]: https://github.com/mserajnik/lost-city-rs-deploy
 [maintainer]: https://github.com/mserajnik
 [pull-requests]: https://github.com/mserajnik/tortoise-deploy/pulls
 [reuse-spec]: https://reuse.software/spec/
 [tortoise-wow]: https://github.com/tortoise-wow/tortoise-wow
-[tortoisebots]: https://github.com/Sagiroth/TortoiseBots
+[tortoisebots]: https://gitlab.com/tortoisebots/TortoiseBots
 [vmangos]: https://github.com/vmangos/core
 [vmangos-deploy]: https://github.com/mserajnik/vmangos-deploy
